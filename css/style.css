@@ -446,6 +446,55 @@ a.bottom-text-w3ls {
     transition: 0.5s all;
 }
 
+/* 让 flex-container 使用 flex 布局 */
+.flex-container {
+    display: flex;
+    flex-direction: row;      
+    justify-content: center;  
+    width: 100%;              
+    gap: 10px;                      /* 设置元素之间的间距 */
+}
+.toggle-container {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    user-select: none;
+    justify-content: center;  
+    width: auto;              
+}
+
+.toggle {
+    width: 60px;
+    height: 34px;
+    background-color: #ccc;
+    border-radius: 34px;
+    position: relative;
+    transition: background-color 0.3s;
+}
+
+.toggle::before {
+    content: "";
+    position: absolute;
+    top: 2px;
+    left: 2px;
+    width: 30px;
+    height: 30px;
+    background-image: url('../CydiaIcon.png'); /* 替换为实际图片地址 */
+    background-size: cover;
+    background-repeat: no-repeat;
+    border-radius: 50%;
+    transition: transform 0.3s;
+}
+
+.toggle.on {
+    background-color: #4caf50;
+}
+
+.toggle.on::before {
+    transform: translateX(26px);
+}
+
+
 /* //copyright */
 
 /* responsive */
@@ -507,7 +556,7 @@ a.bottom-text-w3ls {
     }
 
     .top-content-style {
-        padding: 2vm 1vm 4vm;
+        padding: 2em 1em 4em;
     }
 
     .copyright h2 {
