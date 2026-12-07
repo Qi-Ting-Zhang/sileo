@@ -41,7 +41,11 @@
             "views": [
                 {
                     "class": "DepictionMarkdownView",
-                    "markdown": "### 1.3\n- 新增 搜索三模式，搜索二级菜单\n- 新增 长按拖动调整底栏视觉排序\n- 新增 底栏快捷手势，长按标题可查看详情\n- 新增 兼容TrollFools注入\n- 新增 付费授权，保留原口令授权\n- 新增 一些bug\n- 优化 授权逻辑"
+                    "markdown": "### 1.3.1\n- 修复冷启动加载闪现\n- 新增一些bug"
+                },
+                {
+                    "class": "DepictionMarkdownView",
+                    "markdown": "### 1.3\n- 新增 搜索三模式，搜索二级菜单\n- 新增 长按拖动调整底栏视觉排序\n- 新增 底栏快捷手势，长按标题可查看详情\n- 新增 兼容TrollFools注入\n- 新增 付费授权，保留原口令授权\n- 新增 一些bug\n- 优化 授权逻辑\n- 等等 等等党可以等等"
                 },
                 {
                     "class": "DepictionMarkdownView",
