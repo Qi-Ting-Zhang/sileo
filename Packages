@@ -700,6 +700,23 @@ Sileodepiction: https://qi-ting-zhang.github.io/sileo/sileodepiction/jp.json
 
 Package: com.be-huge.bullet
 Version: 1.0.10
+Architecture: iphoneos-arm64
+Maintainer: 小菜
+Installed-Size: 1072
+Depends: dev.theos.orion (>= 1.0.0), firmware (>= 15.0), preferenceloader, com.opa334.altlist
+Filename: debs/com.be-huge.bullet_1.0.10_iphoneos-arm64.deb
+Size: 205896
+MD5sum: c6040c1a07e38dafc6a0278f241a55ee
+SHA1: d71e784ce14f1e24272b9793d90c05705d4d8588
+SHA256: 9f13e03f8b5eaf4ead0dbfa0c25ea75326103405199ccfdc76725be958b38c35
+Section: Tweaks
+Description: 已公益
+Author: 小菜
+Icon: https://qi-ting-zhang.github.io/sileo/images/icon/bullet.png
+Name: bullet(弹幕通知)-rootless
+
+Package: com.be-huge.bullet
+Version: 1.0.10
 Architecture: iphoneos-arm64e
 Maintainer: 小菜
 Installed-Size: 1072
@@ -710,23 +727,6 @@ Size: 271588
 MD5sum: 7f5d4f556188b234526c4b096c3b54fe
 SHA1: d5528162477c99e4e0e2fa4b1a41fc8e848629e6
 SHA256: 70f1850f15d7b2303a4f72cc6027d4e96cc221897a540a384712c157cc4ed172
-Section: Tweaks
-Description: 已公益
-Author: 小菜
-Icon: https://qi-ting-zhang.github.io/sileo/images/icon/bullet.png
-Name: bullet(弹幕通知)-rootless
-
-Package: com.be-huge.bullet
-Version: 1.0.10
-Architecture: iphoneos-arm64
-Maintainer: 小菜
-Installed-Size: 1072
-Depends: dev.theos.orion (>= 1.0.0), firmware (>= 15.0), preferenceloader, com.opa334.altlist
-Filename: debs/com.be-huge.bullet_1.0.10_iphoneos-arm64.deb
-Size: 205896
-MD5sum: c6040c1a07e38dafc6a0278f241a55ee
-SHA1: d71e784ce14f1e24272b9793d90c05705d4d8588
-SHA256: 9f13e03f8b5eaf4ead0dbfa0c25ea75326103405199ccfdc76725be958b38c35
 Section: Tweaks
 Description: 已公益
 Author: 小菜
@@ -1543,6 +1543,24 @@ Name: 乌贼本地离线授权
 
 Package: com.bvn.dynamicstagefix17
 Version: 1.0.0
+Architecture: iphoneos-arm64
+Maintainer: BVN Repo
+Installed-Size: 336
+Depends: mobilesubstrate, firmware (>= 17.0)
+Filename: debs/com.bvn.dynamicstagefix17_1.0.0_iphoneos-arm64.deb
+Size: 7908
+MD5sum: cd4d5f9ab2340b4eb1ec53b06f032f65
+SHA1: f708884bca227c0670a8f52db40b1ab4372ebac0
+SHA256: 31da892df9cdf7050f7bf33c7f968461d0ad81eb614d1af0903147200d8bca4d
+Section: 分屏＆小窗
+Description: 修复Dynamic Stage在ios17不起作用
+Author: BVN Repo
+Icon: https://qi-ting-zhang.github.io/sileo/images/icon/dy17.png
+Name: Dynamic Stage ios17补丁
+Sileodepiction: https://qi-ting-zhang.github.io/sileo/sileodepiction/dy17.json
+
+Package: com.bvn.dynamicstagefix17
+Version: 1.0.0
 Architecture: iphoneos-arm64e
 Maintainer: BVN Repo
 Installed-Size: 336
@@ -1555,24 +1573,6 @@ SHA1: 8343489c9a64730a4b62c9db465767e8bf539774
 SHA256: f0310e83b474aeb82f24145cb19cf9c139907512dd2320ab45fff4cd0418c314
 Section: 分屏＆小窗
 Description: 修复Dynamic Stage 在ios17不起作用
-Author: BVN Repo
-Icon: https://qi-ting-zhang.github.io/sileo/images/icon/dy17.png
-Name: Dynamic Stage ios17补丁
-Sileodepiction: https://qi-ting-zhang.github.io/sileo/sileodepiction/dy17.json
-
-Package: com.bvn.dynamicstagefix17
-Version: 1.0.0
-Architecture: iphoneos-arm64
-Maintainer: BVN Repo
-Installed-Size: 336
-Depends: mobilesubstrate, firmware (>= 17.0)
-Filename: debs/com.bvn.dynamicstagefix17_1.0.0_iphoneos-arm64.deb
-Size: 7908
-MD5sum: cd4d5f9ab2340b4eb1ec53b06f032f65
-SHA1: f708884bca227c0670a8f52db40b1ab4372ebac0
-SHA256: 31da892df9cdf7050f7bf33c7f968461d0ad81eb614d1af0903147200d8bca4d
-Section: 分屏＆小窗
-Description: 修复Dynamic Stage在ios17不起作用
 Author: BVN Repo
 Icon: https://qi-ting-zhang.github.io/sileo/images/icon/dy17.png
 Name: Dynamic Stage ios17补丁
@@ -2051,6 +2051,24 @@ Sileodepiction: https://qi-ting-zhang.github.io/sileo/sileodepiction/dbys.json
 
 Package: com.iosdump.jumpselect
 Version: 1.0.0
+Architecture: iphoneos-arm64
+Maintainer: iosdump
+Installed-Size: 476
+Depends: mobilesubstrate, preferenceloader
+Filename: debs/com.iosdump.jumpselect_1.0.0_iphoneos-arm64.deb
+Size: 61048
+MD5sum: f84e90bed3d037f317038cd42a6c31fd
+SHA1: ca30eb48bdde440e2f193552ba96bf1b3d61072d
+SHA256: bc0bdbf1fc1f6b89502c572a1e52b00acaee6f892f024df141d9db05c67c99cf
+Section: 你的iPhone不止于此
+Description: 神级插件，为多开应用提供支付跳转及登录跳转选项。支持 iOS 14-17所有越狱 App跳转拦截重定向选择器。插件用处：例如付款时使用微信支付可选多开微信或登录跳转这种也可
+Author: iosdump
+Icon: https://qi-ting-zhang.github.io/sileo/images/icon/js.png
+Name: JumpSelect
+Sileodepiction: https://qi-ting-zhang.github.io/sileo/sileodepiction/js.json
+
+Package: com.iosdump.jumpselect
+Version: 1.0.0
 Architecture: iphoneos-arm64e
 Maintainer: iosdump
 Installed-Size: 476
@@ -2078,24 +2096,6 @@ Size: 61012
 MD5sum: eb7f5898a83dfeceedf8ad3f87129781
 SHA1: 616aec3cb731aff727921d9f5b5751df07553816
 SHA256: 7f015b417179a1cdde1436a8696e68d03a2d36e47211b6684d033babb3e3efef
-Section: 你的iPhone不止于此
-Description: 神级插件，为多开应用提供支付跳转及登录跳转选项。支持 iOS 14-17所有越狱 App跳转拦截重定向选择器。插件用处：例如付款时使用微信支付可选多开微信或登录跳转这种也可
-Author: iosdump
-Icon: https://qi-ting-zhang.github.io/sileo/images/icon/js.png
-Name: JumpSelect
-Sileodepiction: https://qi-ting-zhang.github.io/sileo/sileodepiction/js.json
-
-Package: com.iosdump.jumpselect
-Version: 1.0.0
-Architecture: iphoneos-arm64
-Maintainer: iosdump
-Installed-Size: 476
-Depends: mobilesubstrate, preferenceloader
-Filename: debs/com.iosdump.jumpselect_1.0.0_iphoneos-arm64.deb
-Size: 61048
-MD5sum: f84e90bed3d037f317038cd42a6c31fd
-SHA1: ca30eb48bdde440e2f193552ba96bf1b3d61072d
-SHA256: bc0bdbf1fc1f6b89502c572a1e52b00acaee6f892f024df141d9db05c67c99cf
 Section: 你的iPhone不止于此
 Description: 神级插件，为多开应用提供支付跳转及登录跳转选项。支持 iOS 14-17所有越狱 App跳转拦截重定向选择器。插件用处：例如付款时使用微信支付可选多开微信或登录跳转这种也可
 Author: iosdump
@@ -2740,24 +2740,6 @@ Sileodepiction: https://qi-ting-zhang.github.io/sileo/sileodepiction/lbxx.json
 
 Package: com.qtz.volumepage
 Version: 0.0.1
-Architecture: iphoneos-arm64
-Maintainer: 祁厅长
-Installed-Size: 376
-Depends: mobilesubstrate
-Filename: debs/com.qtz.volumepage_0.0.1_iphoneos-arm64.deb
-Size: 26488
-MD5sum: 0903045dd8eee361445daa750ab91094
-SHA1: f89da5ce6c7168af06682ed125dba0fc60baf5f8
-SHA256: 54f33443b6e5a1243184f0a02a80b09cf8d86525290514784b891f2ae6cfcd5e
-Section: 你的iPhone不止于此
-Description: 在图书 App 中用音量键上下翻页，无设置项默认生效
-Author: 祁厅长
-Icon: https://qi-ting-zhang.github.io/sileo/images/icon/ylfy.png
-Name: 音量翻页
-Sileodepiction: https://qi-ting-zhang.github.io/sileo/sileodepiction/ylfy.json
-
-Package: com.qtz.volumepage
-Version: 0.0.1
 Architecture: iphoneos-arm64e
 Maintainer: 祁厅长
 Installed-Size: 376
@@ -2775,23 +2757,23 @@ Icon: https://qi-ting-zhang.github.io/sileo/images/icon/ylfy.png
 Name: 音量翻页
 Sileodepiction: https://qi-ting-zhang.github.io/sileo/sileodepiction/ylfy.json
 
-Package: com.qtz.wcdhl
+Package: com.qtz.volumepage
 Version: 0.0.1
-Architecture: iphoneos-arm
-Maintainer: qtz
-Installed-Size: 204
-Depends: mobilesubstrate (>= 0.9.5000)
-Filename: debs/com.qtz.wcdhl_0.0.1_iphoneos-arm.deb
-Size: 40868
-MD5sum: 3b4bb34230795b43067e2defe15775ff
-SHA1: a108ea9343160d0bcd6532162ddca8dd11f07a50
-SHA256: f1fcbc03c49c69220ce601a294261770527b57eee7866d31fd4ece3ebfb5103f
-Section: 微信插件
-Description: 顶栏添加背景，双击导航栏激活设置
-Author: qtz
-Icon: https://qi-ting-zhang.github.io/sileo/images/icon/wechat.png
-Name: WCDHL
-Sileodepiction: https://qi-ting-zhang.github.io/sileo/sileodepiction/wcdhl.json
+Architecture: iphoneos-arm64
+Maintainer: 祁厅长
+Installed-Size: 376
+Depends: mobilesubstrate
+Filename: debs/com.qtz.volumepage_0.0.1_iphoneos-arm64.deb
+Size: 26488
+MD5sum: 0903045dd8eee361445daa750ab91094
+SHA1: f89da5ce6c7168af06682ed125dba0fc60baf5f8
+SHA256: 54f33443b6e5a1243184f0a02a80b09cf8d86525290514784b891f2ae6cfcd5e
+Section: 你的iPhone不止于此
+Description: 在图书 App 中用音量键上下翻页，无设置项默认生效
+Author: 祁厅长
+Icon: https://qi-ting-zhang.github.io/sileo/images/icon/ylfy.png
+Name: 音量翻页
+Sileodepiction: https://qi-ting-zhang.github.io/sileo/sileodepiction/ylfy.json
 
 Package: com.qtz.wcdhl
 Version: 0.0.1
@@ -2804,6 +2786,24 @@ Size: 40928
 MD5sum: e17c241712f34730c3c242a759cd8d97
 SHA1: 1456a1bee5467a4d7391eb2abe6d62ead1be5f1b
 SHA256: 3043ea8e27b7a9d2f860b410094316b2f506971bddaa5623f7aac143d23aa1d3
+Section: 微信插件
+Description: 顶栏添加背景，双击导航栏激活设置
+Author: qtz
+Icon: https://qi-ting-zhang.github.io/sileo/images/icon/wechat.png
+Name: WCDHL
+Sileodepiction: https://qi-ting-zhang.github.io/sileo/sileodepiction/wcdhl.json
+
+Package: com.qtz.wcdhl
+Version: 0.0.1
+Architecture: iphoneos-arm
+Maintainer: qtz
+Installed-Size: 204
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: debs/com.qtz.wcdhl_0.0.1_iphoneos-arm.deb
+Size: 40868
+MD5sum: 3b4bb34230795b43067e2defe15775ff
+SHA1: a108ea9343160d0bcd6532162ddca8dd11f07a50
+SHA256: f1fcbc03c49c69220ce601a294261770527b57eee7866d31fd4ece3ebfb5103f
 Section: 微信插件
 Description: 顶栏添加背景，双击导航栏激活设置
 Author: qtz
@@ -3933,6 +3933,24 @@ Name: MenuSupport
 
 Package: local.amap.twotabs
 Version: 1.0
+Architecture: iphoneos-arm64e
+Maintainer: 祁厅长
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate
+Filename: debs/local.amap.twotabs_1.0_iphoneos-arm64e.deb
+Size: 154912
+MD5sum: 597ba7c794e8b02f0360274dc7217948
+SHA1: d90710e71105bd266a243a61338cf306fd4c288a
+SHA256: 8b2d60ecf19a364e6e422d4af8186a823d6ac25066c8b8802a1c6bb936ee16e7
+Section: 你的iPhone不止于此
+Description: 人民的高德，不忘初心砥砺前行
+Author: 祁厅长
+Icon: https://qi-ting-zhang.github.io/sileo/images/icon/rmdgd.png
+Name: 人民的高德
+Sileodepiction: https://qi-ting-zhang.github.io/sileo/sileodepiction/rmdgd.json
+
+Package: local.amap.twotabs
+Version: 1.0
 Architecture: iphoneos-arm64
 Maintainer: 祁厅长
 Depends: mobilesubstrate
@@ -3949,16 +3967,15 @@ Name: 人民的高德
 Sileodepiction: https://qi-ting-zhang.github.io/sileo/sileodepiction/rmdgd.json
 
 Package: local.amap.twotabs
-Version: 1.0
-Architecture: iphoneos-arm64e
+Version: 1.1
+Architecture: iphoneos-arm64
 Maintainer: 祁厅长
-Pre-Depends: rootless-compat(>= 0.9)
 Depends: mobilesubstrate
-Filename: debs/local.amap.twotabs_1.0_iphoneos-arm64e.deb
-Size: 154912
-MD5sum: 597ba7c794e8b02f0360274dc7217948
-SHA1: d90710e71105bd266a243a61338cf306fd4c288a
-SHA256: 8b2d60ecf19a364e6e422d4af8186a823d6ac25066c8b8802a1c6bb936ee16e7
+Filename: debs/local.amap.twotabs_1.1_iphoneos-arm64.deb
+Size: 145664
+MD5sum: 9a24e14bbb91552e8b5dba98b591f766
+SHA1: b6d0c561b2359a0e5809dc5fde7ad79638765233
+SHA256: 15a5227e37787b50a45f35c3b8f154260aebf8091cddc8df74a2110e8806cf57
 Section: 你的iPhone不止于此
 Description: 人民的高德，不忘初心砥砺前行
 Author: 祁厅长
@@ -3985,15 +4002,16 @@ Name: 人民的高德
 Sileodepiction: https://qi-ting-zhang.github.io/sileo/sileodepiction/rmdgd.json
 
 Package: local.amap.twotabs
-Version: 1.1
-Architecture: iphoneos-arm64
+Version: 1.2
+Architecture: iphoneos-arm64e
 Maintainer: 祁厅长
+Pre-Depends: rootless-compat(>= 0.9)
 Depends: mobilesubstrate
-Filename: debs/local.amap.twotabs_1.1_iphoneos-arm64.deb
-Size: 145664
-MD5sum: 9a24e14bbb91552e8b5dba98b591f766
-SHA1: b6d0c561b2359a0e5809dc5fde7ad79638765233
-SHA256: 15a5227e37787b50a45f35c3b8f154260aebf8091cddc8df74a2110e8806cf57
+Filename: debs/local.amap.twotabs_1.2_iphoneos-arm64e.deb
+Size: 193194
+MD5sum: fa9f3a08beab5b86d9c6a103362a520c
+SHA1: c010ce5cdc88e541f3f457d18c2d3bfa532ae2e7
+SHA256: 42b0b69b27a156e82df648eec466f97c0ef6d8ba1b674b20237f90e4056d8c73
 Section: 你的iPhone不止于此
 Description: 人民的高德，不忘初心砥砺前行
 Author: 祁厅长
@@ -4011,24 +4029,6 @@ Size: 158988
 MD5sum: 271efd61ce07d800c1cfae625e128e4f
 SHA1: 94bc3cfba0e899b8f799c9b8b4e027c86026812b
 SHA256: 4624347fbd76cfd4490d1e49f5305f405c4aaa5d4800c61deb8c9e658370ac1e
-Section: 你的iPhone不止于此
-Description: 人民的高德，不忘初心砥砺前行
-Author: 祁厅长
-Icon: https://qi-ting-zhang.github.io/sileo/images/icon/rmdgd.png
-Name: 人民的高德
-Sileodepiction: https://qi-ting-zhang.github.io/sileo/sileodepiction/rmdgd.json
-
-Package: local.amap.twotabs
-Version: 1.2
-Architecture: iphoneos-arm64e
-Maintainer: 祁厅长
-Pre-Depends: rootless-compat(>= 0.9)
-Depends: mobilesubstrate
-Filename: debs/local.amap.twotabs_1.2_iphoneos-arm64e.deb
-Size: 193194
-MD5sum: fa9f3a08beab5b86d9c6a103362a520c
-SHA1: c010ce5cdc88e541f3f457d18c2d3bfa532ae2e7
-SHA256: 42b0b69b27a156e82df648eec466f97c0ef6d8ba1b674b20237f90e4056d8c73
 Section: 你的iPhone不止于此
 Description: 人民的高德，不忘初心砥砺前行
 Author: 祁厅长
@@ -4099,6 +4099,41 @@ Size: 2682368
 MD5sum: dfce2f54a235d7e7f5e77b31150d321f
 SHA1: 9d4aecf5f51fbea272263768d13ac2fdfcdde1f8
 SHA256: 79bde98b178a37e6f8caf08157fdf5de0436aa2cadca7baf1fa93dcdc45169ad
+Section: 你的iPhone不止于此
+Description: 人民的高德，不忘初心砥砺前行
+Author: 祁厅长
+Icon: https://qi-ting-zhang.github.io/sileo/images/icon/rmdgd.png
+Name: 人民的高德
+Sileodepiction: https://qi-ting-zhang.github.io/sileo/sileodepiction/rmdgd.json
+
+Package: local.amap.twotabs
+Version: 1.3.2
+Architecture: iphoneos-arm64e
+Maintainer: 祁厅长
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate
+Filename: debs/local.amap.twotabs_1.3.2_iphoneos-arm64e.deb
+Size: 2683932
+MD5sum: 0c8cd0dbac8f7b02863de0e8ec3069e9
+SHA1: 9eb88e089fc3cff88f18d63112391d4d3625e527
+SHA256: e1a4b610c133f3a6632249fb44161e47aed5a4efe15d0eac8c19862d700f5343
+Section: 你的iPhone不止于此
+Description: 人民的高德，不忘初心砥砺前行
+Author: 祁厅长
+Icon: https://qi-ting-zhang.github.io/sileo/images/icon/rmdgd.png
+Name: 人民的高德
+Sileodepiction: https://qi-ting-zhang.github.io/sileo/sileodepiction/rmdgd.json
+
+Package: local.amap.twotabs
+Version: 1.3.2
+Architecture: iphoneos-arm64
+Maintainer: 祁厅长
+Depends: mobilesubstrate
+Filename: debs/local.amap.twotabs_1.3.2_iphoneos-arm64.deb
+Size: 1094160
+MD5sum: d87c43c0569321677f308f635556e5d7
+SHA1: efe60f0b85b0ea05a841b3288554f476bac51bbc
+SHA256: 190157392284f09b40653ac8e9d84bdd348fb61960517833a3fe69309ea5c08f
 Section: 你的iPhone不止于此
 Description: 人民的高德，不忘初心砥砺前行
 Author: 祁厅长

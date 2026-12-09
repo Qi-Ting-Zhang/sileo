@@ -7,6 +7,6 @@ Architectures: iphoneos-arm64 iphoneos-arm64e
 Components: main
 Description: 自用插件分享，有问题请卸载！！！
 MD5Sum:
- a7b8ebaec0392dd950da3fca5e6e7312 172537 Packages
- 9d20468e13211712e573aec6f9318eb2 37061 Packages.bz2
- 8e9b1508a5b25039dbd26315c587b0c4 45142 Packages.gz
+ 666a44293b104a8ff0cc5c17e71affc0 173836 Packages
+ 144f8e7a6a8718d68eae78641d1c6e15 37286 Packages.bz2
+ 875954e8db12d0f319ead6b119c5994b 45350 Packages.gz
