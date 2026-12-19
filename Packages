@@ -4176,6 +4176,41 @@ Icon: https://qi-ting-zhang.github.io/sileo/images/icon/rmdgd.png
 Name: 人民的高德
 Sileodepiction: https://qi-ting-zhang.github.io/sileo/sileodepiction/rmdgd.json
 
+Package: local.amap.twotabs
+Version: 1.4.1
+Architecture: iphoneos-arm64e
+Maintainer: 祁厅长
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate
+Filename: debs/local.amap.twotabs_1.4.1_iphoneos-arm64e.deb
+Size: 4018254
+MD5sum: 44046c548fcbbc4ab10e2d8f3b8ecb59
+SHA1: 24ea1d14efd578ca5151d893bfc3d8e8d918228a
+SHA256: 72c4501e309ff54d0432f01a16089289d2d7deb3b00c5db59404d411f5dacd11
+Section: 你的iPhone不止于此
+Description: 人民的高德，不忘初心砥砺前行
+Author: 祁厅长
+Icon: https://qi-ting-zhang.github.io/sileo/images/icon/rmdgd.png
+Name: 人民的高德
+Sileodepiction: https://qi-ting-zhang.github.io/sileo/sileodepiction/rmdgd.json
+
+Package: local.amap.twotabs
+Version: 1.4.1
+Architecture: iphoneos-arm64
+Maintainer: 祁厅长
+Depends: mobilesubstrate
+Filename: debs/local.amap.twotabs_1.4.1_iphoneos-arm64.deb
+Size: 1610384
+MD5sum: 681810b4befed82f41fb690fd75ca255
+SHA1: 10b89d7cdc3b0a322e990c98df5ad5b00f34d06e
+SHA256: 0c7673c6fd19ad04dde010ef7a20ed68eff442797f538287411c5c5efeb583ab
+Section: 你的iPhone不止于此
+Description: 人民的高德，不忘初心砥砺前行
+Author: 祁厅长
+Icon: https://qi-ting-zhang.github.io/sileo/images/icon/rmdgd.png
+Name: 人民的高德
+Sileodepiction: https://qi-ting-zhang.github.io/sileo/sileodepiction/rmdgd.json
+
 Package: love.litten.rose
 Version: 1.1.0
 Architecture: iphoneos-arm64
