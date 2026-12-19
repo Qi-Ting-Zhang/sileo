@@ -47,6 +47,10 @@
             "views": [
                 {
                     "class": "DepictionMarkdownView",
+                    "markdown": "### 1.4.1\n- 修复 组件隐藏对沉浸模式的羁绊"
+                },
+                {
+                    "class": "DepictionMarkdownView",
                     "markdown": "### 1.4\n- 优化 验证授权体验\n- 新增 一键沉浸，长按「你看，又急」触发显隐\n- 新增 三个组件隐藏\n- 修复 搜索框返回位置错误\n- 优化 冗余代码\n- 新增 若干bug"
                 },
                 {
