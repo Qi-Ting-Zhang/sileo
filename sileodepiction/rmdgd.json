@@ -15,6 +15,12 @@
                     "class": "DepictionButtonView"
                 },
                 {
+                    "text": "点击查看vcr",
+                    "action": "https://qi-ting-zhang.github.io/sileo/vcr/rmdgd.MOV",
+                    "openExternal": 1,
+                    "class": "DepictionButtonView"
+                },
+                {
                     "class": "DepictionMarkdownView",
                     "markdown": "### 人民的高德\n- 净化高德地图烦人的弹窗卡片视图\n- 长按首页激活"
                 },
@@ -39,6 +45,10 @@
             "class": "DepictionStackView",
             "tabname": "更新日志",
             "views": [
+                {
+                    "class": "DepictionMarkdownView",
+                    "markdown": "### 1.4\n- 优化 验证授权体验\n- 新增 一键沉浸，长按「你看，又急」触发显隐\n- 新增 三个组件隐藏\n- 修复 搜索框返回位置错误\n- 优化 冗余代码\n- 新增 若干bug"
+                },
                 {
                     "class": "DepictionMarkdownView",
                     "markdown": "### 1.3.2\n- 修复 底栏手势失效问题\n- 新增 若干bug\n- 优化 一些魔法"
